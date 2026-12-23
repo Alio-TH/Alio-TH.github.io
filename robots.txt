@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://Ruoxi-Luo.github.io/al-folio/sitemap.xml
+Sitemap: https://Alio-TH.github.io/al-folio/sitemap.xml
