@@ -10,7 +10,7 @@ category: research
 
 Center for Cognitive Neuroscience at Duke University
 
-*July 2025 – September 2026 | Durham, NC, USA*
+_July 2025 – September 2026 | Durham, NC, USA_
 
 ## Overview
 
