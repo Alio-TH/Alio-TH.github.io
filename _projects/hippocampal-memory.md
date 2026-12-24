@@ -10,7 +10,7 @@ category: research
 
 Duke Kunshan Natural & Applied Sciences Division
 
-*August 2024 – Present | Kunshan, China*
+_August 2024 – Present | Kunshan, China_
 
 ## Overview
 
@@ -29,7 +29,7 @@ I lead an ongoing project investigating how hippocampal theta frequency dynamics
 
 ## Related Publication
 
-Jiang et al. (2025). Sustained hippocampal theta oscillations reflect experience-dependent learning in backward temporal-order memory retrieval. *The Journal of Neuroscience, 45*(26), e1223232025.
+Jiang et al. (2025). Sustained hippocampal theta oscillations reflect experience-dependent learning in backward temporal-order memory retrieval. _The Journal of Neuroscience, 45_(26), e1223232025.
 
 [View publication](https://doi.org/10.1523/JNEUROSCI.1223-23.2025)
 
