@@ -10,7 +10,7 @@ category: research
 
 Duke University School of Medicine
 
-*July 2025 – December 2025 | Durham, NC, USA*
+_July 2025 – December 2025 | Durham, NC, USA_
 
 ## Overview
 
